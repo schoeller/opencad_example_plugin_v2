@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "opencad-example-plugin-v2"
+version = "0.1.0"
+edition = "2021"
+description = "API v2 example plugin for acadrust gate testing."
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# Pinned to the host's current acadrust revision (94df2c3) so the plugin is ABI-compatible.
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", rev = "1fb770fb150c2ee340570b56980e1cfdaf68d2da", features = ["host"] }

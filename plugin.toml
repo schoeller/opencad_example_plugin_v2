@@ -1,0 +1,13 @@
+[plugin]
+id = "opencad.example_v2"
+name = "Example Plugin V2"
+version = "0.1.0"
+description = "API v2 example plugin for acadrust gate testing."
+api_version = 2
+ribbon_order = 90
+command_prefixes = ["EXV2_HELLO"]
+
+[opencad]
+# Intentionally left empty: this is a legacy API v2 plugin that does not
+# declare acadrust metadata. It should be installable and loadable on a host
+# where the acadrust gate is restricted to API v4+.
